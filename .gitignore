@@ -42,7 +42,9 @@ next-env.d.ts
 
 # harness
 harness/**/__pycache__/
-harness/solutions/*.py
+
+# local python venv
+.venv/
 
 # clerk configuration (can include secrets)
 /.clerk/
